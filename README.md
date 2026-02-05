@@ -1,33 +1,65 @@
-## Hey, I'm SDxY
+# Hi, I'm SDxY
 
-Embedded/Systems Engineer with a strong focus on integration, deployment, and making complex systems actually work.
+I build practical software systems end-to-end: backend services, bots, telemetry pipelines, and dashboards that people actually use.
 
-I build across the full stack — from flight controller firmware and autopilot C++ code to Django backends, Telegram/Discord bots, React frontends, and Qt/QML desktop apps. Most of my work lives at the intersection of embedded systems, robotics, and software engineering.
+Most of my work sits at the intersection of **automation**, **real-time data**, and **product delivery** — from idea to a running service on a Linux server.
 
-### What I do
+---
 
-**Embedded & Robotics** — Modifying ArduPilot source code (C++), writing Lua scripts for flight automation, working with MAVLink/MAVProxy telemetry, SITL simulation, building and flashing custom firmware for VTOL/Plane platforms.
+## What I’m into
 
-**Backend & API** — Python/Django with PostgreSQL, JWT auth, Celery + RabbitMQ for async tasks, REST APIs with DRF and FastAPI.
+- **Backend & APIs:** Django services, authentication, background jobs, integrations
+- **Bots & communities:** Discord/Telegram automation (XP, achievements, utilities, scheduling)
+- **Telemetry & devices:** ingestion, parsing, tracking assets/boards, simulations, realtime messaging
+- **Desktop UI:** Qt/QML interfaces for operator workflows (overlays, mapping, control panels)
+- **Deployment:** Linux servers, systemd, env configs, monitoring-minded setups
 
-**Bots & Integrations** — Telegram bots (pyTelegramBotAPI), Discord bots with XP systems and cross-platform bridges (Discord ↔ Telegram), scheduling, monitoring.
+---
 
-**Frontend** — React 18 with TypeScript, Vue 3, Tailwind CSS, Recharts. Admin panels, dashboards, activity pages.
+## Tech stack
 
-**Desktop / GCS** — Qt 6 / QML for ground control station interfaces: overlays, video streams, joystick mapping, custom toolbars.
+**Backend**
+- Python, Django
+- PostgreSQL
+- Celery + RabbitMQ
+- REST APIs, JWT auth
 
-**DevOps** — Linux (Ubuntu VPS), Docker, systemd services, WSL2 dev environment, venv/dependency management, CI/CD basics.
+**Frontend**
+- React
+- Tailwind CSS
 
-### Notable projects
+**Desktop**
+- Qt / QML
 
-- [`vtol-co-pilot`](https://github.com/HubMan17/vtol-co-pilot) — VTOL co-pilot system with dead reckoning, route planning, return-to-home, and orbit modes (Python)
-- [`KBRS_backend_django`](https://github.com/HubMan17/KBRS_backend_django) + [`KBRS_discord_bot`](https://github.com/HubMan17/KBRS_discord_bot) + [`KBRS_react_activity`](https://github.com/HubMan17/KBRS_react_activity) — Full-stack ecosystem: Django backend, Discord bot with XP/achievements system, React activity dashboard
-- [`shop-co-ecommerce`](https://github.com/HubMan17/shop-co-ecommerce) — Modern e-commerce store built with Vue 3 and FastAPI
-- [`salary-tracker`](https://github.com/HubMan17/salary-tracker) — Cross-platform salary tracking app (Flutter/Dart), 10 releases, runs on Android, iOS, Web, Desktop
-- [`academic-paper-generator`](https://github.com/HubMan17/academic-paper-generator) — Service for automated generation of academic papers from Git repositories
+**Telemetry / Robotics**
+- ArduPilot ecosystem
+- Lua scripting (autopilot-side)
+- UDP-based simulators & parsers
 
-### Contacts
+**DevOps**
+- Ubuntu/Linux, systemd
+- gunicorn
+- .env-based configuration, migrations, backups/restores
 
+---
+
+## How I work
+
+- I like building **small reliable modules** that scale into bigger systems.
+- I care about **clear UX** (even in internal tools).
+- I ship, measure, iterate.
+
+---
+
+## Contact
+
+If you want to talk about a project, collaboration, or just exchange ideas — feel free to reach out.
+
+- GitHub: **@HubMan17**
 - Telegram: [@sdxy_x](https://t.me/sdxy_x)
 - Email: dzhanatly@gmail.com
 - LeetCode: [sdxy](https://leetcode.com/u/sdxy/)
+
+---
+
+<sub>Currently improving architecture discipline: cleaner boundaries, stronger observability, better test strategy.</sub>
